@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ikagai — Portfolio
+   Pranav Sankhyan — Portfolio
    Theme toggle, mobile navigation, active-section highlighting and
    lightweight scroll reveals. No dependencies.
    ========================================================================== */
